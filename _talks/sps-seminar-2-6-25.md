@@ -1,6 +1,6 @@
 ---
 title: "The Past, Present, and Future of Antimatter"
-excerpt: "(Image credit: NASA's Goddard Space Flight Center)<br/><img src='/files/Pulsar.JPG'>"
+excerpt: "(Image credit: NASA's Goddard Space Flight Center)<br/><img src='/images/Pulsar.JPG'>"
 collection: talks
 type: "Talk"
 permalink: /talks/2025-02-06-sps-seminar
