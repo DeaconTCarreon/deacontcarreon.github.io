@@ -1,6 +1,6 @@
 ---
 title: "The Ambitions of a Lunar Return: NASA Artemis Program"
-excerpt: "(Image credit: NASA)<br/><img src='/files/Orion.jpeg'>"
+excerpt: "(Image credit: NASA)<br/><img src='/images/Orion.jpeg'>"
 collection: talks
 type: "Talk"
 permalink: /talks/2026-03-10-sps-seminar
