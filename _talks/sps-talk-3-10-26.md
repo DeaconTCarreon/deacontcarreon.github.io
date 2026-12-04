@@ -1,6 +1,6 @@
 ---
 title: "The Ambitions of a Lunar Return: NASA Artemis Program"
-excerpt: "(Image credit: NASA)<br/><img src='/files/Orion.JPG'>"
+excerpt: "(Image credit: NASA)<br/><img src='/files/Orion.jpeg'>"
 collection: talks
 type: "Talk"
 permalink: /talks/2026-03-10-sps-seminar
@@ -9,7 +9,7 @@ date: 2026-03-10
 location: "Berkeley, CA, USA"
 ---
 
-<img src="/images/Orion.png" alt="Orion" style="display: block; margin: 0 auto; width: 100%; max-width: 1200px; border-radius: 10px; margin-bottom: 20px;">
+<img src="/images/Orion.jpeg" alt="Orion" style="display: block; margin: 0 auto; width: 100%; max-width: 1200px; border-radius: 10px; margin-bottom: 20px;">
 
 [Seminar Slides](https://deacontcarreon.github.io/files/3_10_2026 SPS Lightning Talk.pdf)
 
