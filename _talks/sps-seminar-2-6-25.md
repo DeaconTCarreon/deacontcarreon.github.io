@@ -1,6 +1,6 @@
 ---
 title: "The Past, Present, and Future of Antimatter"
-excerpt: "(Image credit: NASA's Goddard Space Flight Center)<br/><img src='/images/Pulsar.JPG'>"
+excerpt: "(Image credit: NASA's Goddard Space Flight Center)<br/><img src='/images/Pulsar.jpg'>"
 collection: talks
 type: "Talk"
 permalink: /talks/2025-02-06-sps-seminar
@@ -9,7 +9,7 @@ date: 2025-02-06
 location: "Berkeley, CA, USA"
 ---
 
-<img src="/images/Pulsar.JPG" alt="Pulsar" style="display: block; margin: 0 auto; width: 100%; max-width: 1200px; border-radius: 10px; margin-bottom: 20px;">
+<img src="/images/Pulsar.jpg" alt="Pulsar" style="display: block; margin: 0 auto; width: 100%; max-width: 1200px; border-radius: 10px; margin-bottom: 20px;">
 
 [Seminar Slides](https://deacontcarreon.github.io/files/2_6_2025 SPS UG Seminar.pdf)
 
