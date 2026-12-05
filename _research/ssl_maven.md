@@ -8,13 +8,13 @@ venue: "SSL"
 location: "UC Berkeley"
 ---
 
-<img src="/images/MAVEN Spacecraft.jpg" alt="IDL Tplot" style="display: block; margin: 0 auto; width: 100%; max-width: 1200px; border-radius: 10px; margin-bottom: 20px;">
+<img src="/images/MAVEN Spacecraft.jpg" alt="MAVEN" style="display: block; margin: 0 auto; width: 100%; max-width: 1200px; border-radius: 10px; margin-bottom: 20px;">
 
 The MAVEN spacecraft orbited Mars for 12 years from 2013 to 2025 with a mission to understand the atmospheric evolution of the planet. In December 2025, Contact was permanently lost with the spacecraft, however we stil have all of its data to analyze.
 
 I joined this research project in Spring 2026, and I have learned how to operate IDL out of MobaXTerm, which has included tplot. Tplot is a system that allows graphing many variables from the spacecraft on one plot, and it can let you zoom in and do various actions.
 
-Certain actions I've learned allows zooming in, being able to obtain certain values, spliting data into individual components, removing plots, and downloading data as txt files (can later be converted into csv). One way I've utilized these commands is by working to plot count rates alongside with the tangent altitude of the MAVEN spacecraft from Scorpius X-1, an extra-solar X-ray source.
+Certain actions I've learned allows zooming in, being able to obtain certain values, spliting data into individual components, removing plots, and downloading data as txt files (can later be converted into csv). One way I've utilized these commands is by working to plot count rates alongside with the tangent altitude of the MAVEN spacecraft. Tangent altitude is the smallest height from the Martian surface to the SEP instrument's line of sight. And the count rates here are specifically looking at Scorpius X-1, an extra-solar X-ray source.
 
 ## Scorpius X-1
 
